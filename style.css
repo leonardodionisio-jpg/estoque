@@ -1,0 +1,125 @@
+/* Configurações básicas da página */
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+/* Cabeçalho e menu */
+header, nav {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+nav a, header a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+nav a:hover, header a:hover {
+    text-decoration: underline;
+}
+
+/* Tabelas (index.php e historico.php) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+/* Alerta de estoque baixo */
+tr.baixo {
+    background-color: #ffe5e5;
+    color: #b30000;
+    font-weight: bold;
+}
+
+/* Botões e links da coluna Ações */
+td.acoes {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+td.acoes a,
+button {
+    padding: 6px 10px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+td.acoes a:hover,
+button:hover {
+    opacity: 0.9;
+}
+
+/* Botão Excluir */
+button.perigo {
+    background-color: #e74c3c;
+}
+
+/* Formulários (login, produto e movimentar) */
+form.formulario {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+form.formulario label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+form.formulario input,
+form.formulario select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form.formulario small {
+    display: block;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+form.formulario button {
+    width: 100%;
+    padding: 10px;
+    background-color: #2ecc71;
+    font-size: 16px;
+}
